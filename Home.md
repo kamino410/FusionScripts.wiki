@@ -8,4 +8,5 @@
 
 ## Fusion 360 API 関連のメモ
 
-* [pipを使うには](./tips/pip)
+* [pipを使うには](./tips-pip)
+* [リソースファイルを参照する](./tips-pip)
