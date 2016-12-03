@@ -9,4 +9,3 @@
 ## Fusion 360 API 関連のメモ
 
 * [pipを使うには](./tips/pip)
-* [テンプレート](./tips/template)
