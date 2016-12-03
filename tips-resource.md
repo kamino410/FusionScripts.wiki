@@ -6,10 +6,12 @@ Fusion 360上でスクリプトを実行するときのcurrent directoryは`AppD
 
 ## ディレクトリ構造の例
 
+```
 Project
 ├ main.py
 └ resources
   └ hoge.csv
+```
 
 ## 例
 
