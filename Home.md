@@ -4,7 +4,7 @@
 
 ## 仕様
 
-* [プロペラ](./spec/prop.md)
+* [プロペラ](./drawprop)
 
 ## Fusion 360 API 関連のメモ
 
